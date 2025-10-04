@@ -14,7 +14,11 @@
     "@nuxt/test-utils": "^3.19.2",
     "eslint": "^9.37.0",
     "nuxt": "^4.1.2",
+    "nuxt-auth-utils": "^0.5.25",
     "vue": "^3.5.22",
     "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "nuxi": "3.28.0"
   }
 }
