@@ -10,7 +10,8 @@
     "postinstall": "nuxt prepare",
     "format": "prettier --write .",
     "lint": "eslint --ext .ts,.js,.vue",
-    "lint:fix": "eslint --ext .ts,.js,.vue --fix"
+    "lint:fix": "eslint --ext .ts,.js,.vue --fix",
+    "typecheck": "nuxt typecheck"
   },
   "dependencies": {
     "@nuxt/eslint": "^1.9.0",
@@ -19,10 +20,13 @@
     "nuxt": "^4.1.2",
     "nuxt-auth-utils": "^0.5.25",
     "vue": "^3.5.22",
-    "vue-router": "^4.5.1"
+    "vue-router": "^4.5.1",
+    "zod": "^4.1.11"
   },
   "devDependencies": {
+    "@types/node": "^22.18.8",
     "nuxi": "3.28.0",
-    "prettier": "3.6.2"
+    "prettier": "3.6.2",
+    "vue-tsc": "3.1.0"
   }
 }
