@@ -1,10 +1,6 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  modules: [
-    '@nuxt/eslint',
-    '@nuxt/test-utils',
-    'nuxt-auth-utils'
-  ],
-  runtimeConfig: {}
+  modules: ['@nuxt/eslint', '@nuxt/test-utils', 'nuxt-auth-utils'],
+  runtimeConfig: {},
 })
